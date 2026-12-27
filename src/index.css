@@ -2373,3 +2373,132 @@ body.light-theme .mig-cta::before {
     linear-gradient(to right, rgba(15, 23, 18, 0.06) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(15, 23, 18, 0.06) 1px, transparent 1px);
 }
+
+
+/*=============== RECOMMENDATIONS ===============*/
+.recommendations-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.75rem;
+}
+
+.recommendations-grid--single {
+  grid-template-columns: 1fr;
+  max-width: 820px;
+}
+
+.rec-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.rec-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.rec-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+
+.rec-card__name {
+  margin: 0;
+  font-size: var(--h3-font-size);
+  font-weight: var(--font-semi-bold);
+  color: var(--white-color);
+  transition: color 0.25s ease;
+}
+
+a.rec-card__name:hover {
+  color: var(--first-color);
+}
+
+.rec-card__role {
+  margin: 0;
+  font-size: var(--small-font-size);
+  color: var(--first-color);
+  line-height: 1.45;
+}
+
+.rec-card__rel {
+  margin: 0;
+  font-size: var(--smaller-font-size);
+  color: var(--text-color);
+}
+
+.rec-card__date {
+  flex-shrink: 0;
+  font-size: var(--smaller-font-size);
+  color: var(--text-color);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding-top: 0.2rem;
+}
+
+.rec-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  flex: 1;
+}
+
+.rec-card__body {
+  position: relative;
+  padding-left: 2.25rem;
+}
+
+.rec-card__body::before {
+  content: '“';
+  position: absolute;
+  top: -0.55rem;
+  left: 0;
+  font-family: Georgia, serif;
+  font-size: 3.5rem;
+  line-height: 1;
+  color: var(--first-color);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.rec-card__text {
+  margin: 0;
+  font-size: var(--normal-font-size);
+  line-height: 1.7;
+  color: var(--text-color);
+}
+
+.rec-card__toggle {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.25rem;
+  font-size: var(--small-font-size);
+  font-weight: var(--font-medium);
+  color: var(--first-color);
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.rec-card__toggle:hover {
+  opacity: 0.8;
+}

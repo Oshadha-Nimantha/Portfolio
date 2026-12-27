@@ -5,6 +5,7 @@ import About from './components/About';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Certificates from './components/Certificates';
+import Recommendations from './components/Recommendations';
 import Contact from './components/Contact';
 import Cursor from './components/Cursor';
 import Footer from './components/Footer';
@@ -84,6 +85,7 @@ function App() {
               <li><a href="#experience" className="nav__link" onClick={closeMenu}>Experience</a></li>
               <li><a href="#projects" className="nav__link" onClick={closeMenu}>Projects</a></li>
               <li><a href="#awards" className="nav__link" onClick={closeMenu}>Awards</a></li>
+              <li><a href="#recommendations" className="nav__link" onClick={closeMenu}>Reviews</a></li>
               <li><a href="#contact" className="nav__contact" onClick={closeMenu}>Contact me</a></li>
             </ul>
             <div className="nav__close" id="nav-close" onClick={closeMenu}>
@@ -112,6 +114,7 @@ function App() {
         <ScrollReveal><Experience /></ScrollReveal>
         <ScrollReveal><Projects /></ScrollReveal>
         <ScrollReveal><Certificates /></ScrollReveal>
+        <ScrollReveal><Recommendations /></ScrollReveal>
         <ScrollReveal><Contact /></ScrollReveal>
       </main>
 
